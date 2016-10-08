@@ -3,4 +3,5 @@
 
 _ITALICED_
 
-The quick brown fox jumps over a lazy dog. 
+The quick brown fox jumps over a lazy dog. <br>
+newline
